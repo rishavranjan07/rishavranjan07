@@ -122,19 +122,6 @@ I'm a **B.Tech Computer Science & Engineering** student at **Gandhi Engineering 
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavranjan07/rishavranjan07/output/github-snake-dark.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/rishavranjan07/rishavranjan07/output/github-snake.svg" width="95%" />
-</picture>
-
-</div>
-
-<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
-
 ## 🤝 Let's Connect
 
 <div align="center">
