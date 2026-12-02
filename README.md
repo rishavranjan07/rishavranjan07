@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Rishav Ranjan</h1>
+<img src="assets/banner.svg" alt="Rishav Ranjan" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Software+Developer+%F0%9F%92%BB;Full-Stack+Developer+%F0%9F%8C%90;ML+%26+Data+Science+Enthusiast+%F0%9F%A4%96;Always+learning,+always+building+%F0%9F%9A%80" alt="Typing SVG" />
 
@@ -9,33 +9,63 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=rishavranjan07&label=Profile%20Views&color=0e75b6&style=for-the-badge)
 ![Followers](https://img.shields.io/github/followers/rishavranjan07?label=Followers&style=for-the-badge&logo=github&color=181717)
 ![Stars](https://img.shields.io/github/stars/rishavranjan07?label=Stars&style=for-the-badge&logo=github&color=yellow)
+![Open to Work](https://img.shields.io/badge/Open%20to-Internships-2ea44f?style=for-the-badge)
 
-</div>
-
----
-
-## 💫 About Me
-
-- 🎓 B.Tech Computer Science & Engineering student at **Gandhi Engineering College, Bhubaneswar** (2023 – 2027)
-- 💻 Passionate about **software development**, **data science**, and **artificial intelligence**
-- 🌱 Currently strengthening my **DSA** and building full-stack and ML projects
-- 🤝 Open to **internships, collaborations, and open-source** contributions
-- 📫 Reach me at **rishavranjan0716@gmail.com**
-
----
-
-## 🌐 Let's Connect
-
-<div align="center">
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishavranjan0716/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishavranjan0716@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/therishavranjan)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishavranjan07)
 
 </div>
 
----
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+## 👨‍💻 About Me
+
+> *"I turn ideas into working software, one commit at a time."*
+
+I'm a **B.Tech Computer Science & Engineering** student at **Gandhi Engineering College, Bhubaneswar**, passionate about **software development**, **data science**, and **artificial intelligence**. I enjoy building full-stack web apps and exploring how machine learning can solve real problems.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔭 Currently
+- 🛠️ Building full-stack and ML projects
+- 🧠 Strengthening **Data Structures & Algorithms**
+- 🌐 Exploring **Next.js** and modern web development
+
+</td>
+<td width="50%" valign="top">
+
+### 🎯 Looking For
+- 💼 Internships and entry-level opportunities
+- 🤝 Collaboration on open-source projects
+- 📚 Mentors and peers to learn from
+
+</td>
+</tr>
+</table>
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+## 🎓 Education
+
+| Degree | Institution | Duration |
+|--------|-------------|----------|
+| 🎓 B.Tech, Computer Science & Engineering | Gandhi Engineering College, Bhubaneswar | 2023 – 2027 |
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+## 💼 Experience
+
+| Role | Organization | Period |
+|------|--------------|--------|
+| 🤖 Machine Learning Intern | Edunet Foundation | Summer 2025 |
+| 🌐 Web Development Intern | VaultofCodes | Summer 2025 |
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
 ## 🛠️ Tech Stack
 
@@ -75,16 +105,7 @@
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
----
-
-## 💼 Experience
-
-| Role | Organization | Period |
-|------|--------------|--------|
-| 🤖 Machine Learning Intern | Edunet Foundation | Summer 2025 |
-| 🌐 Web Development Intern | VaultofCodes | Summer 2025 |
-
----
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
 ## 📊 GitHub Stats
 
@@ -99,23 +120,38 @@
 
 </div>
 
----
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
-## 📈 Contribution Graph
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/36BCF7/rishavranjan07" alt="Rishav's GitHub contribution chart" width="95%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavranjan07/rishavranjan07/output/github-snake-dark.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/rishavranjan07/rishavranjan07/output/github-snake.svg" width="95%" />
+</picture>
 
 </div>
 
----
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+## 🤝 Let's Connect
 
 <div align="center">
 
+Have a project idea, an opportunity, or just want to say hi? My inbox is always open.
+
+[![Email](https://img.shields.io/badge/rishavranjan0716@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishavranjan0716@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishavranjan0716/)
+[![Instagram](https://img.shields.io/badge/Follow%20on-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/therishavranjan)
+
+<br/>
+
 ### ⭐ If you like my work, consider giving a star!
 
-<i>"Code is like humor. When you have to explain it, it's bad."</i>
+*"Code is like humor. When you have to explain it, it's bad."*
+
+<sub>Made with ❤️ by Rishav Ranjan</sub>
 
 </div>
 
